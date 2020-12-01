@@ -54,7 +54,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 ## Testing
 
 ### Black Box Testing (10 marks)
-*The student must complete the following black box tests.  The actual product and id can be changed*
+*The student must complete the following black-box tests.  The actual product and id can be changed*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added | Product Added | |
@@ -63,7 +63,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added | Product Added  | |
 | 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added | Product Added | |
 | 06 | Add Product<br/>(duplicate ID) | id = 103,<br/> name = "New Product" | Error Message | No error | Adds anyway |
-| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | Error message | loops until the blank is full |
+| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | Error message | Carries on with product having no name |
 | 08 | Remove Product | id = 113| Product removed | Product removed | |
 | 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | Acts as if the number has been deleted even if it isn’t there | |
 | 10 | Print All Products | Print Chosen | 4 products listed | Prints all products | |
