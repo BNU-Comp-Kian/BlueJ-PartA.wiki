@@ -68,7 +68,7 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 | 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | Acts as if the number has been deleted even if it isn’t there | |
 | 10 | Print All Products | Print Chosen | 4 products listed | Prints all products | |
 | 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 | Adds to the quantity | |
-| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message | Won’t let me sell | |
+| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message | Error Message | |
 | 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 | Won’t let me sell  | |   
 | 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 | Won’t let me sell  | |   
 | 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message | Won’t let me sell   | |   
